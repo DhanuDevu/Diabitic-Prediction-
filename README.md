@@ -11,7 +11,7 @@ Scikit-learn
 Matplotlib   
 
 ## Dataset  
-Pima Indians Diabetes Dataset
+Pima Indians Diabetes Dataset  
 File used: diabetes.csv
       
 ## How to Run
